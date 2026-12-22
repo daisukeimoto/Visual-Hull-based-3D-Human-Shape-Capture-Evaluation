@@ -2,7 +2,7 @@
 Experimental Characterization of Temporal and Geometric  Accuracy in Visual Hull-Based Human Shape and Motion  Capture Using Synchronized Multi-Camera Vision, submitted to Sensors (under review)
 
 ## Overview
-A dedicated 3D capturing system using 28 global-shutter genlock synchronized cameras is developed (Figure 1). A set of sample images is a static manequine captured by the system (Figure 2). A set of corresponding silhouettes is used for analysis (Figure 3). The results of VH 3D human mesh (filename: Model3D.obj) were shown as Figure 4.
+A dedicated 3D capturing system using 28 global-shutter genlock synchronized cameras is developed (Figure 1). A set of sample images is a static manequine captured by the system (Figure 2). A set of corresponding silhouettes is used for analysis (Figure 3). The results of VH 3D human mesh (output filename: Model3D.obj) were shown as Figure 4.
 
 ## Requirements
 python
