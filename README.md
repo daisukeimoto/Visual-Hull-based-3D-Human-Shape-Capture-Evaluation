@@ -1,54 +1,28 @@
 # Visual-Hull-based-3D-Human-Shape-Capture-Evaluation
-
 Experimental Characterization of Temporal and Geometric  Accuracy in Visual Hull-Based Human Shape and Motion  Capture Using Synchronized Multi-Camera Vision, submitted to Sensors (under review)
 
-
-
-\# Overview
-
+## Overview
 A dedicated 3D capturing system using 28 global-shutter genlock synchronized cameras is developed.
-
 <img src="./src/Figure1.jpg" width = "986" alt="all" />
-
 A set of sample images is a static manequine captured by the system.
-
-<img src="./src/Figure2.jpg" width = "986" height = "349" alt="all" />
-
+<img src="./src/Figure2.jpg" width = "986" alt="all" />
 A set of silhouettes is used for analysis.
-
-<img src="./src/Figure3.jpg" width = "986" height = "349" alt="all" />
-
+<img src="./src/Figure3.jpg" width = "986" alt="all" />
 The results of VH 3D human mesh (filename: Model3D.obj) were shown in the following figure.
+<img src="./src/Figure4.jpg" width = "986" alt="all" />
 
-<img src="./src/Figure4.jpg" width = "986" height = "349" alt="all" />
-
-
-
-\# Requirements
-
+## Requirements
 python
+- numpy
+- mcubes
 
-\- numpy
-
-\- mcubes
-
-
-
-\# Usage
-
+## Usage
 python VisualHull\_rapid\_rev.py
 
-
-
-\# Application example
-
+## Application example
 The results of a reconstructed VH 3D human meshes during walking and running sequences were shown in the following figure.
+<img src="./src/Figure5.jpg" width = "986" alt="all" />
 
-<img src="./src/Figure5.jpg" width = "986" height = "349" alt="all" />
-
-
-
-\# License
-
+## License
 MIT license
 
