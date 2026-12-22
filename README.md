@@ -19,7 +19,7 @@ The results of a reconstructed VH 3D human meshes during walking and running seq
 MIT license
 
 ## Figures
-<img src="./src/Figure1.jpg" width = "986" alt="all" / caption="Figure 1">
+<img src="./src/Figure1.jpg" width = "986" alt="all" / title="Figure 1">
 
 <img src="./src/Figure2.jpg" width = "986" alt="all" />
 Figure 2
