@@ -8,25 +8,25 @@ Experimental Characterization of Temporal and Geometric  Accuracy in Visual Hull
 
 A dedicated 3D capturing system using 28 global-shutter genlock synchronized cameras is developed.
 
-!\[Image 1](src/figure1.jpg)
+<img src="./src/figure1.jpg" width = "986" height = "349" alt="all" />
 
 A set of sample images is a static manequine captured by the system.
 
-!\[Image 2](src/figure2.jpg)
+<img src="./src/figure2.jpg" width = "986" height = "349" alt="all" />
 
 A set of silhouettes is used for analysis.
 
-!\[Image 3](src/figure3.jpg)
+<img src="./src/figure3.jpg" width = "986" height = "349" alt="all" />
 
 The results of VH 3D human mesh (filename: Model3D.obj) were shown in the following figure.
 
-!\[Image 4](src/figure4.jpg)
+<img src="./src/figure4.jpg" width = "986" height = "349" alt="all" />
 
 
 
 \# Requirements
 
-python 
+python
 
 \- numpy
 
@@ -44,13 +44,11 @@ python VisualHull\_rapid\_rev.py
 
 The results of a reconstructed VH 3D human meshes during walking and running sequences were shown in the following figure.
 
-!\[Image 5](src/figure5.jpg)
+<img src="./src/figure5.jpg" width = "986" height = "349" alt="all" />
 
 
 
 \# License
 
 MIT license
-
-
 
