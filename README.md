@@ -8,7 +8,7 @@ Experimental Characterization of Temporal and Geometric  Accuracy in Visual Hull
 
 A dedicated 3D capturing system using 28 global-shutter genlock synchronized cameras is developed.
 
-<img src="./src/Figure1.jpg" width = "986" height = "349" alt="all" />
+<img src="./src/Figure1.jpg" width = "986" alt="all" />
 
 A set of sample images is a static manequine captured by the system.
 
