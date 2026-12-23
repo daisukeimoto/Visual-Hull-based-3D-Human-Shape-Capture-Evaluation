@@ -10,11 +10,11 @@ python
 - mcubes
 
 ## Preprocessing
-Camera calibration of each cameras needs to be conducted in advance. The internal parameter matrix, rotation matrix, translation vector, and projection matrix obtained were saved in the "Calibration" folder. The filenames of each matrices or vector are as follows:
-"CIM.txt" - internal parameter matrix, 
-"Rot.txt" - rotation matrix,
-"Trans.txt" - translation vector,
-"P.txt" - projection matrix.
+Camera calibration of each cameras needs to be conducted in advance. The internal parameter matrix, rotation matrix, translation vector, and projection matrix obtained were saved in the "Calibration" folder. The filenames of each matrices or vector are as follows:\\
+"CIM.txt" - internal parameter matrix,\\ 
+"Rot.txt" - rotation matrix,\\
+"Trans.txt" - translation vector,\\
+"P.txt" - projection matrix.\\
 Before camera calibration conducted, Lens distortion  needs to be perfectly corrected if needed.
 
 ## Usage
